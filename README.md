@@ -16,13 +16,14 @@ graduation. One entry per mint, ever. A drawdown halt stops new entries
 while equity is more than 22% below its peak. Deterministic, no network, no
 randomness, no clock.
 
-Dev-window backtest (local simulator approximating the harness: 2-slot
-latency, 1.25% curve fees, tx fees, 1%-of-reserve order cap, 5 positions):
-about +0.5 to +1.2 SOL net on 10 SOL across nearby parameter settings, max
-drawdown roughly 6–12%, 70–85 distinct mints traded — comfortably inside the
-guardrails (≥20 round trips of ≥0.01 SOL, drawdown ≤50%). Parameters sit in
-the middle of the profitable sensitivity ranges rather than at the single
-best dev point, since the final window is unseen.
+Dev-window result with the kit's own local grader (`grade-local`, two
+executions, action logs byte-identical): **+1.04 SOL net PnL** on 10 SOL,
+max drawdown 5.2%, 230 fills over 78 coins, 78 round trips — comfortably
+inside the guardrails (≥20 round trips of ≥0.01 SOL, drawdown ≤50%). A local
+simulator approximating the harness gave about +0.5 to +1.2 SOL across nearby
+parameter settings; parameters sit in the middle of the profitable
+sensitivity ranges rather than at the single best dev point, since the final
+window is unseen.
 
 ## Run it
 
